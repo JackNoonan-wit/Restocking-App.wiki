@@ -3,7 +3,6 @@ This page displays everything for the Product section of the app
 
 ***
 
-***
 
 ## What the Product is
 A Product in this app refers to a commerical product, whether it be milk or a pack of cookies.
