@@ -1,6 +1,7 @@
 # Products
 This page displays everything for the Product section of the app
 
+The code for executing each fucntion regarding products is stored within Branch.kt, alike to how branch functions are stored withing its parent BranchAPI.kt
 ***
 
 
