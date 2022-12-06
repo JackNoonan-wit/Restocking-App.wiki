@@ -1,9 +1,13 @@
 # Branches
 This page displays everything for the Branch section of the app
 
+***
+
 ## What the Branch is
 
 A Branch in this app refers to a branch of a comapany, in particular Tesco. Tesco is a shopping centre with multiple branches in different locations, each individual shopping centre is a different branch.
+
+***
 
 ## What can I do regarding Branches
 
