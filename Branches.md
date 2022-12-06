@@ -1,6 +1,7 @@
 # Branches
 This page displays everything for the Branch section of the app
 
+The code executing the functions regarding branches are stored within BranchPI.kt
 ***
 
 ## What the Branch is
